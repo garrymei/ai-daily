@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="400" fill="url(#grad1)"/>
+  
+  <!-- 装饰性圆圈 -->
+  <circle cx="700" cy="100" r="80" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="100" cy="300" r="60" fill="rgba(255,255,255,0.1)"/>
+  
+  <!-- 主标题 -->
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" 
+        text-anchor="middle" fill="white">AI 日报 - 2025/8/27</text>
+  
+  <!-- 新闻标题 -->
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="20" font-weight="bold" 
+        text-anchor="middle" fill="white">PKG-DPO: Optimizing Domai</text>
+  <text x="400" y="150" font-family="Arial, sans-serif" font-size="20" font-weight="bold" 
+        text-anchor="middle" fill="white">n-Specific AI systems wit</text>
+  <text x="400" y="180" font-family="Arial, sans-serif" font-size="20" font-weight="bold" 
+        text-anchor="middle" fill="white">h Physics Knowledge Graph</text>
+  
+  <!-- 来源 -->
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="16" 
+        text-anchor="middle" fill="rgba(255,255,255,0.8)">来源: ArXiv cs.AI</text>
+  
+  <!-- 序号 -->
+  <text x="700" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" 
+        text-anchor="middle" fill="rgba(255,255,255,0.3)">#3</text>
+  
+  <!-- 装饰性线条 -->
+  <line x1="200" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  
+  <!-- 底部信息 -->
+  <text x="400" y="350" font-family="Arial, sans-serif" font-size="14" 
+        text-anchor="middle" fill="rgba(255,255,255,0.7)">AI 日报系统自动生成</text>
+</svg>
